@@ -67,7 +67,7 @@ public class SimuladorTelecomunicaciones extends JFrame implements Telecomunicac
         botonEnviar = new JButton("📡 Enviar Mensaje");
         botonEnviar.setFont(new Font(Font.SANS_SERIF, Font.BOLD, 14));
         botonEnviar.setBackground(new Color(70, 130, 180));
-        botonEnviar.setForeground(Color.WHITE);
+        botonEnviar.setForeground(Color.DARK_GRAY);
 
         botonLimpiar = new JButton("🗑️ Limpiar");
         botonLimpiar.setFont(new Font(Font.SANS_SERIF, Font.PLAIN, 12));
